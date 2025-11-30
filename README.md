@@ -1,0 +1,2 @@
+# ganin
+Hunter x hunter
